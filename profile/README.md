@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pgup-ai/.github/main/profile/logo.png" width="76" alt="PGUP AI" />
+  <img src="https://raw.githubusercontent.com/pgup-ai/.github/main/profile/social-preview.png" alt="PGUP AI J-Bot Review" />
 </p>
 
 <h1 align="center">PGUP AI</h1>
